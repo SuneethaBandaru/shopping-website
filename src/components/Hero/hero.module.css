@@ -1,0 +1,49 @@
+.grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 250px 250px;
+  gap: 15px;
+  padding: 20px;
+}
+
+/* Layout positions */
+.women {
+  grid-row: span 2;
+}
+
+.men {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.kids {
+  grid-column: 3;
+  grid-row: 1;
+}
+
+.cosmetics {
+  grid-column: 2;
+  grid-row: 2;
+}
+
+.accessories {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+  .grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+
+  .women,
+  .men,
+  .kids,
+  .cosmetics,
+  .accessories {
+    grid-column: auto;
+    grid-row: auto;
+  }
+}

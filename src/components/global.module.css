@@ -1,0 +1,31 @@
+.card {
+  align-items: center;
+  padding: 30px; 
+  box-sizing: border-box;
+  background-repeat: no-repeat;
+  display: flex;
+  height: 100%;
+  width: 100%;
+}
+
+.content h3 {
+  font-size: 24px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.content p {
+  color: #777;
+  font-size: 14px;
+  margin: 8px 0 15px;
+}
+
+.content a {
+  color: black;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  border-bottom: 2px solid red;
+  padding-bottom: 3px;
+  text-decoration: none;
+}

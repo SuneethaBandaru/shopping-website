@@ -1,0 +1,59 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  position: relative;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.menu {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+.cart {
+  display: block;
+}
+
+.menu li {
+  cursor: pointer;
+}
+
+/* hamburger hidden on desktop */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* 📱 Mobile */
+@media (max-width: 768px) {
+
+  /* hide menu completely */
+  .menu {
+    display: none;
+  }
+
+  /* hide cart */
+  .cart {
+    display: none;
+  }
+
+  /* show hamburger */
+  .hamburger {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+  }
+
+  /* keep nav clean */
+  .nav {
+    justify-content: space-between;
+  }
+}

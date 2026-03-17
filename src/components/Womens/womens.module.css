@@ -1,0 +1,11 @@
+.card {
+  background-color: #f4d7c7;
+  background-image: url("../../assets/images/women.jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.content h3 {
+  font-size: 40px;
+}

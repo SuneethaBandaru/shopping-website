@@ -25,34 +25,29 @@
   cursor: pointer;
 }
 
-/* hamburger hidden on desktop */
 .hamburger {
   display: none;
   font-size: 28px;
   cursor: pointer;
 }
 
-/* 📱 Mobile */
 @media (max-width: 768px) {
 
-  /* hide menu completely */
+
   .menu {
     display: none;
   }
 
-  /* hide cart */
   .cart {
     display: none;
   }
 
-  /* show hamburger */
   .hamburger {
     display: block;
     font-size: 28px;
     cursor: pointer;
   }
 
-  /* keep nav clean */
   .nav {
     justify-content: space-between;
   }
